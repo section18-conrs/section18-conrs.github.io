@@ -200,11 +200,15 @@ const today = new Date().toISOString().slice(0, 10);
 loadList('data/actualites.json', 'actualites').then(data => {
   const el = document.getElementById('actualites-list');
   if (!data.length) { el.innerHTML = '<div class="text-muted fst-italic">Aucune actualité pour le moment.</div>'; return; }
+  data.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   el.innerHTML = data.map(a => `
     <div class="actu-card">
       <div class="actu-date"><i class="bi bi-calendar3 me-1"></i>${fmtDate(a.date)}</div>
       <div class="actu-titre">${esc(a.titre)}</div>
       ${a.contenu ? `<div class="actu-contenu">${esc(a.contenu)}</div>` : ''}
+      ${(a.liens || []).length ? `<div class="d-flex flex-wrap gap-2 mt-2">${a.liens.map(l => `
+        <a class="btn btn-sm ${/\.pdf$/i.test(l.url) ? 'btn-cnrs' : 'btn-outline-secondary'}" href="${esc(l.url)}"${/\.pdf$/i.test(l.url) ? ' target="_blank"' : ''}>
+          <i class="bi bi-${/\.pdf$/i.test(l.url) ? 'file-earmark-pdf' : 'arrow-right'} me-1"></i>${esc(l.texte)}</a>`).join('')}</div>` : ''}
     </div>`).join('');
 });
 

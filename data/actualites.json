@@ -1,7 +1,18 @@
 [
   {
-    "titre": "Bienvenue sur le site de la Section 18",
-    "contenu": "Le site de la Section 18 — Chimie et Vivant du Comité National de la Recherche Scientifique est désormais en ligne pour le mandat 2025–2029.",
-    "date": "2025-01-01"
+    "titre": "Compte rendu de la session d'automne 2026",
+    "contenu": "La section s'est réunie du 2 au 6 novembre 2026. Le compte rendu officiel de la session est disponible.",
+    "date": "2026-11-30",
+    "liens": [
+      {
+        "texte": "Compte rendu de la session d'automne 2026 (PDF)",
+        "url": "documents/comptes-rendus/CR_Section_18_session_automne_2026.pdf"
+      }
+    ]
+  },
+  {
+    "titre": "Le site de la Section 18 est en ligne",
+    "contenu": "La section se dote d'un site pour faciliter la communication sur ses activités, ses actualités et son fonctionnement auprès de la communauté scientifique et des futurs candidats et candidates.",
+    "date": "2026-11-30"
   }
 ]
