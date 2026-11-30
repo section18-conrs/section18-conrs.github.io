@@ -204,7 +204,9 @@ loadList('data/actualites.json', 'actualites').then(data => {
   el.innerHTML = data.map(a => `
     <div class="actu-card">
       <div class="actu-date"><i class="bi bi-calendar3 me-1"></i>${fmtDate(a.date)}</div>
-      <div class="actu-titre">${esc(a.titre)}</div>
+      <div class="actu-titre">${(a.liens || []).length
+        ? `<a href="${esc(a.liens[0].url)}"${/\.pdf$/i.test(a.liens[0].url) ? ' target="_blank"' : ''}>${esc(a.titre)}</a>`
+        : esc(a.titre)}</div>
       ${a.contenu ? `<div class="actu-contenu">${esc(a.contenu)}</div>` : ''}
       ${(a.liens || []).length ? `<div class="d-flex flex-wrap gap-2 mt-2">${a.liens.map(l => `
         <a class="btn btn-sm ${/\.pdf$/i.test(l.url) ? 'btn-cnrs' : 'btn-outline-secondary'}" href="${esc(l.url)}"${/\.pdf$/i.test(l.url) ? ' target="_blank"' : ''}>
