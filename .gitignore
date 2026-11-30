@@ -1,0 +1,19 @@
+# Contenu privé de l'espace membres : seule la version chiffrée (data/espace-membres.enc.json) est publiée
+prive/
+
+# Ancienne version Flask du site, conservée localement mais jamais publiée
+app.py
+config.py
+insert_membres.py
+section18.db
+templates/
+uploads/
+static/uploads/
+
+# Fichiers techniques
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.vscode/
+*.swp

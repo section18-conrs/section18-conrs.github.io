@@ -1,0 +1,3 @@
+# Dépendances des scripts du dossier outils/ (le site lui-même n'en a aucune)
+cryptography   # outils/chiffrer_espace_membres.py
+python-docx    # outils/generer_modeles_rapport_activite.py
