@@ -181,6 +181,8 @@ h1, h2, h3, h4, h5 { color: var(--accent); }
   border: 1px solid rgba(255,255,255,0.22);
   color: #fff;
 }
+.preambule { max-width: 62rem; margin-bottom: 1.2rem; }
+.preambule p { color: rgba(255,255,255,0.9); font-size: 0.93rem; line-height: 1.55; margin: 0 0 0.6rem; text-align: justify; }
 .mots-cles-titre { font-weight: 700; color: #fff; font-size: 0.9rem; margin-bottom: 0.5rem; }
 .mots-cles-liste {
   columns: 2 22rem;

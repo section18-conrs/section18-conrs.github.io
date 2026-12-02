@@ -17,3 +17,6 @@ __pycache__/
 .DS_Store
 .vscode/
 *.swp
+
+# Documents reçus (pièces jointes), à ne pas publier tels quels
+documents/Mail_*/

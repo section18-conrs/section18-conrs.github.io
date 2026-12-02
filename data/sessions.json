@@ -1,6 +1,16 @@
 {
   "sessions": [
     {
+      "nom": "Session d'automne 2025",
+      "date_debut": "2025-11-17",
+      "date_fin": "2025-11-21",
+      "lieu": "",
+      "description": "Session plénière d'automne.",
+      "emploi_du_temps": [],
+      "compte_rendu": "",
+      "compte_rendu_pdf": "documents/comptes-rendus/CR_Section_18_session_automne_2025.pdf"
+    },
+    {
       "nom": "Instance d'équivalence 2026",
       "date_debut": "2026-01-29",
       "date_fin": "",
