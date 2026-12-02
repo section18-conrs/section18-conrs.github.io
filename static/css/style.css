@@ -543,3 +543,44 @@ h1, h2, h3, h4, h5 { color: var(--accent); }
   .cal-num { font-size: 0.72rem; width: 1.4rem; height: 1.4rem; }
   .cal-entete { font-size: 0.65rem; }
 }
+
+/* ─── Critères d'évaluation ──────────────────────────────────────────────────── */
+.critere-sommaire { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.critere-sommaire a {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.critere-sommaire a:hover { background: var(--surface-2); opacity: 1; }
+.critere-partie { margin-bottom: 2.2rem; scroll-margin-top: 1rem; }
+.critere-titre {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+  border-bottom: 2px solid var(--cnrs-yellow);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+.critere-sous { font-weight: 600; color: var(--text-dark); margin: 0.8rem 0 0.3rem; }
+.critere-texte { font-size: 0.93rem; line-height: 1.6; max-width: 60rem; }
+.critere-carte {
+  height: 100%;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--cnrs-navy);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 0.9rem 1.1rem;
+}
+[data-bs-theme="dark"] .critere-carte { border-left-color: var(--accent); }
+.critere-grade { font-weight: 700; color: var(--accent); margin-bottom: 0.4rem; }
+.critere-carte ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
+.critere-carte li { margin-bottom: 0.25rem; }
+.critere-carte li::marker { color: var(--cnrs-yellow-dim); }
+.appel a { text-decoration: none; font-weight: 600; padding: 0 1px; }
+.critere-notes ol { font-size: 0.82rem; color: var(--text-muted); padding-left: 1.3rem; }
+.critere-notes li { margin-bottom: 0.35rem; scroll-margin-top: 1rem; }
+.critere-notes li:target { background: var(--cnrs-yellow-bg); }
+.critere-notes .retour { text-decoration: none; }
