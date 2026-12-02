@@ -245,7 +245,7 @@ loadList('data/motions.json', 'motions').then(data => {
   if (!data.length) { document.getElementById('info-motions').textContent = "En cours d'écriture"; return; }
   data.sort((a, b) => (b.date_vote || '').localeCompare(a.date_vote || ''));
   document.getElementById('info-motions').textContent =
-    data.length + (data.length > 1 ? ' motions' : ' motion') + ' · dernière : ' + fmtDate(data[0].date_vote);
+    data.length + (data.length > 1 ? ' motions' : ' motion') + (data[0].date_vote ? ' · dernière : ' + fmtDate(data[0].date_vote) : '');
 });
 </script>
 </body>

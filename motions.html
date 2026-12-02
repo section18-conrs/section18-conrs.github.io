@@ -108,7 +108,7 @@ loadList('data/motions.json', 'motions').then(motions => {
       </div>
       <div class="texte-riche">${md(m.texte)}</div>
       ${m.pdf ? `<a href="${esc(fileUrl(m.pdf))}" target="_blank" class="btn btn-sm btn-outline-secondary mt-2">
-        <i class="bi bi-file-earmark-pdf me-1"></i>Version PDF signée</a>` : ''}
+        <i class="bi bi-file-earmark-pdf me-1"></i>Version PDF</a>` : ''}
     </article>`).join('');
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 });
