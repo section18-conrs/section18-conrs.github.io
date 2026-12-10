@@ -152,9 +152,9 @@
     },
     {
       "nom": "Session de printemps 2027",
-      "date_debut": "2027-06-28",
-      "date_fin": "2027-07-01",
-      "lieu": "Salle Pierre Auger",
+      "date_debut": "2027-06-14",
+      "date_fin": "2027-06-18",
+      "lieu": "Salle Jacques Monod",
       "description": "Session plénière de printemps.",
       "emploi_du_temps": [],
       "compte_rendu": "",
