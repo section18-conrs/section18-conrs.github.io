@@ -92,11 +92,18 @@
     },
     {
       "nom": "Instance d'équivalence 2027",
-      "date_debut": "2027-01-14",
+      "date_debut": "2027-01-28",
       "date_fin": "",
       "lieu": "Visioconférence",
       "description": "Examen des demandes d'équivalence de diplôme des candidates et candidats aux concours.",
-      "emploi_du_temps": [],
+      "emploi_du_temps": [
+        {
+          "date": "2027-01-28",
+          "horaire": "9h00 – 13h00",
+          "activite": "Instance d'équivalence",
+          "details": ""
+        }
+      ],
       "compte_rendu": "",
       "compte_rendu_pdf": ""
     },
